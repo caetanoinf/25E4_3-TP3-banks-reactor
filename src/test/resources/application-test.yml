@@ -1,0 +1,11 @@
+spring:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+logging:
+  level:
+    root: INFO
+    br.edu.infnet.banks: DEBUG
+    org.springframework.r2dbc: DEBUG

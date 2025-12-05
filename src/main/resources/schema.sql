@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS banks;
+
+CREATE TABLE banks (
+    id SERIAL PRIMARY KEY,
+    ispb VARCHAR(8) NOT NULL UNIQUE,
+    name VARCHAR(255) NOT NULL,
+    code INTEGER UNIQUE,
+    full_name VARCHAR(255) NOT NULL
+);

@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: tp3-banks-reactor
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/banksdb
+    username: postgres
+    password: postgres
+
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+logging:
+  level:
+    root: INFO
+    br.edu.infnet.banks: DEBUG
+    org.springframework.r2dbc: DEBUG
